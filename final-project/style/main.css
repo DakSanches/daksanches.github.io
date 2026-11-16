@@ -11,13 +11,51 @@ Color Palette
 
 body {
   font-family: "Merriweather";
+  color: #fefae0;
   background-color: #606c38;
   margin: 0;
 }
 
 nav {
+  text-align: center;
+  border: 1px solid #283618;
+  border-radius: 12px;
   color: #fefae0;
   background-color: #283618;
+  position: sticky;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: block;
+  padding: 0.6em 1.25em;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+nav a:link {
+  color: #fefae0;
+}
+
+nav a:visited {
+  color: #fefae0;
+}
+
+nav a:hover {
+  background-color: #BC6C25;
+}
+
+nav a:active {
+  background-color: #4494da;
+  color: #ffffff;
+}
+
+nav a:focus {
+  outline: 3px solid #4494da;
+  outline-offset: 2px;
 }
 
 h1 {

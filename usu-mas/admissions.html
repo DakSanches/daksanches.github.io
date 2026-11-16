@@ -84,20 +84,23 @@
         </div>
 
         <div class="card">
-          <h2>Request information</h2>
+          <h2>Request Information</h2>
+
           <p>
             Not ready to apply yet? Tell us a little about yourself and what
             you're interested in studying, and an admissions counselor will
             follow up with program details, upcoming information session dates,
             and answers to any questions you have.
           </p>
-          <form action="https://httpbin.org/post" method="post" target="_blank">
+
+          <form action="https://httpbin.org/post" method="post" target="_blank" id = "info-form" >
             <div class="field">
               <label for="full-name">Full name</label>
               <input type="text" id="full-name" name="full-name" required />
             </div>
+
             <div class="field">
-              <label for="Email address">Email address</label>
+              <label for="email">Email address</label>
               <input
                 type="email"
                 id="email"
@@ -106,6 +109,7 @@
                 required
               />
             </div>
+
             <fieldset>
               <legend>I am interested in</legend>
               <input
@@ -124,9 +128,10 @@
               />
               <label for="level-grad">Graduate study</label>
             </fieldset>
+
             <div class="field">
               <label for="program">Program of interest</label>
-              <select id="program" id="program" required>
+              <select id="program" name="program" required>
                 <option value="" disabled selected>Choose a program</option>
                 <option value="spellcraft">
                   B.A. in Spellcraft and Enchantment
@@ -142,16 +147,21 @@
                 <option value="undecided">I'm not sure yet</option>
               </select>
             </div>
+
             <div class="field">
-              <label for="questions">Questions of comments</label>
+              <label for="questions">Questions or comments</label>
               <textarea
-                name="questions"
                 id="questions"
+                name="questions"
                 rows="5"
-                placeholder="Ask us anything about the progream, admissions, or campus life."
+                placeholder="Ask us anything about the program, admissions, or campus life."
               ></textarea>
             </div>
+
             <button type="submit">Send My Request</button>
+
+            <p id="form-message" class="form-message" hidden aria-live="polite" ></p>
+
           </form>
         </div>
 
@@ -179,5 +189,8 @@
         Copyright &copy; USU College of Magic and Sorcery - All rights reserved.
       </p>
     </footer>
+
+    <script src="magic.js" defer></script>
+
   </body>
 </html>
