@@ -10,10 +10,36 @@ Color Palette
 @import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Shippori+Antique+B1&display=swap");
 
 body {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "nav nav"
+    "main main"
+    "footer footer";
+  height: 100vh;
+  gap: 10px;
+
   font-family: "Merriweather";
   color: #fefae0;
   background-color: #606c38;
   margin: 0;
+}
+
+#pageHeader {
+  grid-area: header;
+  background-color: #283618;
+  color: #fefae0;
+  padding: 0.5em;
+  margin: 0;
+  border-radius: 0 0 56px 0;
+}
+
+#pageHeader h1 {
+  padding-bottom: 0;
+}
+
+#pageNav{
+  grid-area: nav;
 }
 
 nav {
@@ -22,7 +48,6 @@ nav {
   border-radius: 12px;
   color: #fefae0;
   background-color: #283618;
-  position: sticky;
 }
 
 nav li {
@@ -45,7 +70,7 @@ nav a:visited {
 }
 
 nav a:hover {
-  background-color: #BC6C25;
+  background-color: #bc6c25;
 }
 
 nav a:active {
@@ -58,19 +83,12 @@ nav a:focus {
   outline-offset: 2px;
 }
 
-h1 {
-  background-color: #283618;
-  color: #fefae0;
-  padding: 0.5em;
-  margin: 0;
-  border-radius: 0 0 56px 0;
-}
-
 ul {
   list-style: none;
 }
 
-footer {
+#pageFooter {
+  grid-area: footer;
   background-color: #283618;
   color: #fefae0;
   font-size: 0.75em;
@@ -78,4 +96,45 @@ footer {
   text-align: center;
   padding: 2.25em 1.5em;
   border-radius: 0 56px 0 0;
+}
+
+#homeBio {
+  grid-area: main;
+  margin: 1.5em 50px;
+  padding: 20px 5%;
+  /* background-color: red; */
+  /* border: medium dashed gray; */
+  border-radius: 1.2em;
+  align-items: center;
+  background-color: #283618;
+}
+
+#homeBio h2 {
+  display: block;
+  font-size: larger;
+  width: 45%;
+  background-color: gray;
+  border-radius: 10px;
+  text-align: left;
+  padding: 20px;
+  margin-bottom: 5px;
+}
+
+#homeBio p {
+  display: inline-block;
+  /* border: thin solid grey; */
+  border-radius: 5px;
+  background-color: #283618;
+  font-size: medium;
+  width: 45%;
+  text-align: left;
+  vertical-align: top;
+  padding: 20px;
+  margin-top: 0;
+}
+
+#homeBio img {
+  display: inline;
+  max-width: 15%;
+  margin: 0 15%;
 }
