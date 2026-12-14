@@ -120,7 +120,6 @@ ul {
 
 #mainLeft {
   grid-area: mainLeft;
-  display: inline-block;
   margin: 1.5em 50px;
   padding: 20px 5%;
   border-radius: 1.2em;
