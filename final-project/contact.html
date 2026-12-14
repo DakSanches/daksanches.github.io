@@ -14,7 +14,7 @@
       rel="stylesheet"
     />
   </head>
-  <body>
+  <body id="layout2">
     <!-- Header -->
     <div id="pageHeader">
       <h1>Dakota Sanches - Contact</h1>
@@ -26,14 +26,53 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="resume.html">Resume</a></li>
-          <li><a href="about-me.html">About Me</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="pastwork.html">Past Work</a></li>
         </ul>
       </nav>
     </div>
     <!-- Main -->
 
-    <div id="pageMain"></div>
+    <div id="main">
+      <form
+        name="Name"
+        method="post"
+        action="mailto:email@mail.com"
+        enctype="text/plain"
+      >
+        <fieldset>
+          <legend>Contact Me</legend>
+          <p>
+            <label for="yourname">Enter your Name:</label>
+            <input
+              type="text"
+              name="yourname"
+              id="yourname"
+              value="Jane Doe"
+              tabindex="1"
+              required
+            />
+          </p>
+          <p>
+            <label for="youremail">Enter your Email:</label>
+            <input
+              type="text"
+              name="youremail"
+              id="youremail"
+              value="Your email"
+              tabindex="2"
+            />
+          </p>
+
+          <p>
+            <label for="yourmessage">Enter your message:</label>
+            <textarea name="yourmessage" id="yourmessage">
+Your message</textarea
+            >
+          </p>
+        </fieldset>
+      </form>
+    </div>
 
     <!-- footer -->
     <div id="pageFooter">
