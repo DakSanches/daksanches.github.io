@@ -21,7 +21,7 @@ Color Palette
   grid-template-columns: 50% 50%;
   grid-template-rows: 150px 80px 1fr 100px;
 
-  font-family: "Merriweather";
+  font-family: "Merriweather", 'Times New Roman', Times, serif;
   color: #fefae0;
   background-color: #606c38;
   margin: 0;
@@ -118,12 +118,41 @@ ul {
   border-radius: 0 56px 0 0;
 }
 
+footer a {
+  padding: 0.6em 1.25em;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+footer a:link{
+  color: #fefae0;
+}
+
+footer a:visited {
+  color: #fefae0;
+}
+
+footer a:hover {
+  background-color: #bc6c25;
+}
+
+footer a:active {
+  background-color: #4494da;
+  color: #ffffff;
+}
+
+footer a:focus {
+  outline: 3px solid #4494da;
+  outline-offset: 2px;
+}
+
 #mainLeft {
   grid-area: mainLeft;
   margin: 1.5em 50px;
   padding: 20px 5%;
   border-radius: 1.2em;
   align-items: center;
+  background-color: #28361865;
 }
 
 #mainLeft h2 {
