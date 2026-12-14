@@ -18,6 +18,7 @@ body {
     "footer footer";
   height: 100vh;
   gap: 10px;
+  grid-template-rows: 150px 80px 1fr 100px;
 
   font-family: "Merriweather";
   color: #fefae0;
@@ -38,7 +39,7 @@ body {
   padding-bottom: 0;
 }
 
-#pageNav{
+#pageNav {
   grid-area: nav;
 }
 
